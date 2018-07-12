@@ -48,13 +48,14 @@ When the reader has completed this code pattern, they will understand how to:
 3. User interacts with Web UI to choose location of a fire.
 4. Web UI interacts with ML model to predict brightness of fire.
 
-# Included components
+## Included components
 
-* [title](link): description
+* [Watson Studio](https://console.bluemix.net/catalog/services/watson-studio)
+* [Machine Learning](https://console.bluemix.net/catalog/services/machine-learning)
 
-# Featured technologies
+## Featured technologies
 
-* [title](link): description
+* [Artificial Intelligence](https://medium.com/ibm-data-science-experience): Artificial intelligence can be applied to disparate solution spaces to deliver disruptive technologies.
 
 # Blog
 
