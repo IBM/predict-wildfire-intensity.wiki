@@ -77,6 +77,8 @@ But how to get started? IBM has developed [code patterns](https://developer.ibm.
 The data provided by NASA is high-quality, scientific data that is freely available thanks to the commitment of the space program and the taxpayers who fund it. Using information from [FIRMS (Fire Information for Resource Management)](https://firms.modaps.eosdis.nasa.gov/map/#z:3;c:-37.5,12.1;l:24hrs) we demonstrate how to build a predictive model with Watson Studio and Machine Learning. The satellites that circle the earth are able to capture the intensity of wildfires (and volcanos as well!), and this information can be used for ML training. The Predict Wildfire pattern will walk the developer through the steps to build this, as well as an interactive map that provides the UI.
 How will you answer the Call for Code? What can you do with Watson Studio and Machine Learning to help mitigate disasters? Get started with this code pattern.
 
+![video-to-gif](https://github.com/IBM/predict-wildfire-intensity/blob/master/doc/source/video/PredictWildfireDemo.gif)
+
 # Links
 
 * [IBM Call for Code](https://developer.ibm.com/callforcode/)Answer the Call for Code by building global solutions for disaster preparedness.
