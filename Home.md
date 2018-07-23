@@ -68,6 +68,11 @@ When the reader has completed this Code Pattern, they will understand how to:
 
 ## Blog Content
 
+IBM has launched [Call for Code](https://developer.ibm.com/callforcode/) in an attempt to empower and inspire software developers to help "Create applications that improve disaster preparedness, build resilient communities, and safeguard the health and well-being of individuals and institutions." With the help of the worldwide community of software developers, The Linux Foundation, UN Human Rights, and American Red Cross, IBM hopes to mitigate the effects of natural disasters.
+But how to get started? IBM has developed [Code Patterns](https://developer.ibm.com/code/patterns/) to provide roadmaps for solving complex programming challenges. Each one contains code, diagrams, and instructions to give a developer what they need to solve a problem. For those answering the Call for Code, we have [Predict Wildfire Intensity](Pattern link here). This Pattern uses data from NASA and IBM Machine Learning to build a predictive model.
+The data provided by NASA is high-quality, scientific data that is freely available thanks to the commitment of the space program and the taxpayers who fund it. Using information from [FIRMS (Fire Information for Resource Management)](https://firms.modaps.eosdis.nasa.gov/map/#z:3;c:-37.5,12.1;l:24hrs) we demonstrate how to build a predictive model with Watson Studio and Machine Learning. The satellites that circle the earth are able to capture the intensity of wildfires (and volcanos as well!), and this information can be used for ML training. The Predict Wildfire Pattern will walk the developer through the steps to build this, as well as an interactive map that provides the UI.
+How will you answer the Call for Code? What can you do with Watson Studio and Machine Learning to help mitigate disasters? Get started with this code pattern.
+
 # Links
 
 * [IBM Call for Code](https://developer.ibm.com/callforcode/)Answer the Call for Code by building global solutions for disaster preparedness.
