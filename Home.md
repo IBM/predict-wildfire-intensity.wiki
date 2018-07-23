@@ -64,7 +64,11 @@ When the reader has completed this Code Pattern, they will understand how to:
 
 ## Blog Title
 
+Learn how to Predict Wildfire Intensity with Watson Studio and Machine Learning
+
 ## Blog Author
+
+Scott D'Angelo
 
 ## Blog Content
 
